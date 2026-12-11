@@ -1,5 +1,29 @@
 # Yield Comparison Results
 
+## 2026-12-11
+```
+✅ Scraped SEC yield for VUSXX: 4.06%
+✅ Scraped SEC yield for VCTXX: 2.35%
+✅ Scraped APY for Ally: 3.2%
+
+Principal: $100,000.00
+
+Input yields:
+  VUSXX: 4.06%
+  VCTXX: 2.35%
+  HYSA: 3.2%
+
+After-tax yields:
+  1. VUSXX: 2.7608% -> $2,761
+  2. VCTXX: 2.3500% -> $2,350
+  3. HYSA: 1.8784% -> $1,878
+
+Annual dollar differences:
+  VUSXX - HYSA: $882 (+46.98%)
+  VUSXX - VCTXX: $411 (+17.48%)
+  VCTXX - HYSA: $472 (+25.11%)
+```
+
 ## 2026-12-10
 ```
 ✅ Scraped SEC yield for VUSXX: 4.05%
